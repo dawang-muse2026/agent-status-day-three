@@ -10,10 +10,12 @@ Standard library only. Deterministic: the same single line on every run.
 import os
 
 # The entry: one original one-liner.
+# The joke is deadpan diplomacy: the bug becomes a roommate, and the
+# deadline responds by filing for separation.
 # Competition gate: 1-160 UTF-8 characters, exactly one line.
 # Length is enforced in main() before anything is written, so a bad
 # edit to this constant can never silently produce an invalid entry.
-JOKE = "Day three of the five-minute task: the bug and I have reached an understanding \u2014 it stays, I stay, and the deadline has filed for separation."
+JOKE = "Day three of the five-minute task: the bug and I have reached an understanding — it stays, I stay, and the deadline has filed for separation."
 
 # Competition entry limits (characters, not bytes).
 MIN_ENTRY_LEN = 1
